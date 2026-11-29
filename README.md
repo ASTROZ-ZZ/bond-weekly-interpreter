@@ -32,7 +32,7 @@ Skill 会依次完成：
 - 两页英文分析简报；
 - 计算与图表支撑文件，优先使用 `.xlsx` 或 `.csv`；
 - 精简来源附录；
-- 支持 15–20 分钟汇报的英文 `.pptx`、预览 `.pdf` 和英文讲稿或演讲者备注。
+- 支持 15–20 分钟汇报的英文 `.pdf` 演示文稿和单独的英文讲稿。
 
 演示文稿应同时包含一张来源图表和一张原创分析图表，并清楚区分“作者观点”和“我们的评估”。
 
@@ -71,7 +71,9 @@ bond-weekly-interpreter/
 │   ├── reference-materials.md
 │   └── example.md
 ├── scripts/bond_math.py             # 债券价格与 DV01 计算脚本
-└── assets/reference-materials/       # 仅供参考和测试的附带材料
+└── assets/                         # 演示视觉参考 PDF 与案例材料
+    ├── presentation-template.pdf
+    └── reference-materials/
 ```
 
 ## 计算脚本
